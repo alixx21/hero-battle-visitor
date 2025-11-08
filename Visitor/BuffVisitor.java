@@ -6,6 +6,7 @@ import Heroes.Mage;
 import Heroes.Warrior;
 
 public class BuffVisitor implements Visitor {
+
     @Override
     public void visitArcher(Archer archer) {
         System.out.println("Buffs for:"+ archer.getHeroName());
